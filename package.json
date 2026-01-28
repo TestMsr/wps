@@ -5,6 +5,12 @@
     "description": "Clawdbot WPS365 Open Platform channel plugin",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
+    "files": [
+      "src",
+      "clawdbot.plugin.json",
+      "README.md",
+      "index.ts"
+    ],
     "scripts": {
       "build": "tsc",
       "prepublishOnly": "npm run build"

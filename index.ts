@@ -6,7 +6,7 @@ import { setWpsRuntime } from "./src/runtime.js";
 
 const plugin = {
   id: "wps",
-  name: "wps",
+  name: "Wps",
   description: "wps channel plugin (Open Platform)",
   configSchema: emptyPluginConfigSchema(),
   register(api: ClawdbotPluginApi) {
